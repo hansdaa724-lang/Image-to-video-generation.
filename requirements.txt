@@ -1,0 +1,5 @@
+
+aiogram>=3.13,<4
+huggingface_hub>=0.30
+python-dotenv>=1.0
+Pillow>=10.0
