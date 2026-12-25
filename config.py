@@ -6,7 +6,6 @@ load_dotenv()
 
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 HF_TOKEN = os.getenv("HF_TOKEN")
-
 ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
 
 CHAT_MODEL = os.getenv(
